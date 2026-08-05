@@ -1,0 +1,8 @@
+{
+  "rules": [
+    {"pattern": "plc.speed_fpm", "severity": "info", "tolerance": 0.5},
+    {"pattern": "plc.reject_delay_ms", "severity": "critical", "tolerance": 5},
+    {"pattern": "camera.*", "severity": "warning", "tolerance": 0.1}
+  ]
+}
+

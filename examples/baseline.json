@@ -1,0 +1,12 @@
+{
+  "plc": {
+    "recipe": "A17",
+    "speed_fpm": 42.0,
+    "reject_delay_ms": 180
+  },
+  "camera": {
+    "exposure_ms": 3.2,
+    "accept_threshold": 0.86
+  }
+}
+
